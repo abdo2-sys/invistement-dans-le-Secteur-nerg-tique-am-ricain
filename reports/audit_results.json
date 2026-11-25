@@ -1,0 +1,63 @@
+{
+  "XLE": {
+    "anomaly_details": [
+      {
+        "type": "extreme_adjusted_return_warning",
+        "row": 550,
+        "date": "2020-03-09"
+      }
+    ],
+    "rows": 2220,
+    "date_min": "2018-01-02",
+    "date_max": "2026-10-30",
+    "missing_by_column": {
+      "Date": 0,
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "duplicate_dates": 0,
+    "invalid_dates": 0,
+    "nonpositive_prices": 0,
+    "negative_volume": 0,
+    "zero_volume": 0,
+    "ohlc_inconsistencies": 0,
+    "large_abs_adj_returns_over_20pct": 1,
+    "weekend_rows": 0,
+    "unsorted_dates": false
+  },
+  "SPY": {
+    "anomaly_details": [],
+    "rows": 2220,
+    "date_min": "2018-01-02",
+    "date_max": "2026-10-30",
+    "missing_by_column": {
+      "Date": 0,
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "duplicate_dates": 0,
+    "invalid_dates": 0,
+    "nonpositive_prices": 0,
+    "negative_volume": 0,
+    "zero_volume": 0,
+    "ohlc_inconsistencies": 0,
+    "large_abs_adj_returns_over_20pct": 0,
+    "weekend_rows": 0,
+    "unsorted_dates": false
+  },
+  "synchronization": {
+    "xle_rows": 2220,
+    "spy_rows": 2220,
+    "common_rows": 2220,
+    "xle_dates_without_spy": 0,
+    "spy_dates_without_xle": 0
+  }
+}

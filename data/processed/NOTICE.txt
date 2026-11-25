@@ -1,0 +1,1 @@
+Le fichier synchronisé sera généré après collecte ou rechargement.

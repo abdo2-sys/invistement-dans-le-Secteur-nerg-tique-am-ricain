@@ -1,0 +1,1 @@
+Les rapports et figures de données réelles seront générés par python -m scripts.run_d02.

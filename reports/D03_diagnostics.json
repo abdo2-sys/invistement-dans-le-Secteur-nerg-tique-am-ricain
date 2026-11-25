@@ -1,0 +1,14 @@
+{
+  "train": {
+    "adf_pvalue": 9.377596115569692e-21
+  },
+  "ARIMA": {
+    "ljung_box_pvalue_lag10": 4.995953765668944e-07
+  },
+  "SARIMA": {
+    "ljung_box_pvalue_lag10": 7.583073168374173e-06
+  },
+  "SARIMAX": {
+    "ljung_box_pvalue_lag10": 3.0663255096063548e-06
+  }
+}

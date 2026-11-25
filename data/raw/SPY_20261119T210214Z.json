@@ -1,0 +1,13 @@
+{
+  "sha256": "f43a05278481f68ac3cd7af5583ff02c78f66a9708402d55c30b6448073af32d",
+  "ticker": "SPY",
+  "source": "Yahoo Finance via yfinance",
+  "acquired_at_utc": "2026-11-19T21:02:14.908079+00:00",
+  "start_inclusive": "2018-01-01",
+  "end_exclusive": "2026-10-31",
+  "frequency": "1d",
+  "timezone_of_session": "America/New_York",
+  "adjustment": "auto_adjust=False; OHLC bruts, Adj Close fourni séparément",
+  "rows": 2220,
+  "filename": "SPY_20261119T210214Z.csv"
+}

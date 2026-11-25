@@ -1,0 +1,13 @@
+{
+  "sha256": "fb8d0d6900dc0b5891d5461cb45e43bd1116b64349e0259f7fb4643612b924ce",
+  "ticker": "XLE",
+  "source": "Yahoo Finance via yfinance",
+  "acquired_at_utc": "2026-11-16T16:10:49.091905+00:00",
+  "start_inclusive": "2018-01-01",
+  "end_exclusive": "2026-10-31",
+  "frequency": "1d",
+  "timezone_of_session": "America/New_York",
+  "adjustment": "auto_adjust=False; OHLC bruts, Adj Close fourni séparément",
+  "rows": 2220,
+  "filename": "XLE_20261116T161049Z.csv"
+}
