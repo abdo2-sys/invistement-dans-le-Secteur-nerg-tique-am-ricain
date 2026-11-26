@@ -1,0 +1,54 @@
+verification,status
+Absence de dates manquantes,PASS
+Absence de dates dupliquees,PASS
+Ordre chronologique,PASS
+Splits autorises,PASS
+Validation non vide,PASS
+Test non vide,PASS
+Dates validation conformes,PASS
+Dates test conformes,PASS
+Convergence GARCH Train,PASS
+Omega positif Train,PASS
+Alpha positif ou nul Train,PASS
+Beta positif ou nul Train,PASS
+Stationnarite variance Train,PASS
+Convergence GARCH Train + validation,PASS
+Omega positif Train + validation,PASS
+Alpha positif ou nul Train + validation,PASS
+Beta positif ou nul Train + validation,PASS
+Stationnarite variance Train + validation,PASS
+Valeurs numeriques finies,PASS
+Variances strictement positives,PASS
+Volatilites strictement positives,PASS
+Variance = volatilite au carre,PASS
+Annualisation correcte,PASS
+Variance observee = rendement au carre,PASS
+Perte = rendement oppose,PASS
+VaR 95 positive,PASS
+ES 95 superieure a VaR,PASS
+Depassements VaR 95 corrects,PASS
+VaR 99 positive,PASS
+ES 99 superieure a VaR,PASS
+Depassements VaR 99 corrects,PASS
+VaR 99 superieure a VaR 95,PASS
+ES 99 superieure a ES 95,PASS
+Coherence des depassements,PASS
+Livrable : D04_arch_lm.json,PASS
+Livrable : D04_garch_parameters.json,PASS
+Livrable : D04_garch_summary.txt,PASS
+Livrable : D04_garch_test_parameters.json,PASS
+Livrable : D04_volatility_forecasts.csv,PASS
+Livrable : D04_diagnostics.json,PASS
+Livrable : D04_arch_comparison.csv,PASS
+Livrable : D04_var_es.csv,PASS
+Livrable : D04_volatility_metrics.csv,PASS
+Livrable : D04_risk_backtesting.csv,PASS
+Livrable : figures/D04_volatility_validation.png,PASS
+Livrable : figures/D04_volatility_test.png,PASS
+Livrable : figures/D04_diagnostics_train.png,PASS
+Livrable : figures/D04_diagnostics_refit.png,PASS
+Livrable : figures/D04_VaR_ES_95_validation.png,PASS
+Livrable : figures/D04_VaR_ES_95_test.png,PASS
+Livrable : figures/D04_VaR_ES_99_validation.png,PASS
+Livrable : figures/D04_VaR_ES_99_test.png,PASS
+Livrable : figures/D04_backtesting.png,PASS

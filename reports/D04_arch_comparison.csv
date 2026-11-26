@@ -1,0 +1,3 @@
+model,arch_lm_pvalue,arch_effect
+Avant GARCH,1.3349750801327802e-60,True
+Apres GARCH,0.11090492953658011,False

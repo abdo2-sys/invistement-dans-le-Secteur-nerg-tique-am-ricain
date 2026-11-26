@@ -1,0 +1,43 @@
+{
+  "target": "target",
+  "features": [
+    "xle_lag_1",
+    "xle_lag_2",
+    "xle_lag_5",
+    "spy_lag_1",
+    "spy_lag_5",
+    "xle_mean_5",
+    "xle_mean_20",
+    "xle_vol_5",
+    "xle_vol_20",
+    "spy_vol_20"
+  ],
+  "feature_count": 10,
+  "forecast_horizon": "1 trading session",
+  "return_unit": "decimal log return",
+  "volatility_unit": "daily decimal",
+  "information_available_until": "t-1",
+  "splits": [
+    {
+      "period": "train",
+      "observations": 1238,
+      "features": 10,
+      "start_date": "2018-02-01",
+      "end_date": "2022-12-30"
+    },
+    {
+      "period": "validation",
+      "observations": 502,
+      "features": 10,
+      "start_date": "2023-01-03",
+      "end_date": "2024-12-31"
+    },
+    {
+      "period": "test",
+      "observations": 459,
+      "features": 10,
+      "start_date": "2025-01-02",
+      "end_date": "2026-10-30"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "Ridge",
+  "alpha": 1.0,
+  "standardization": true,
+  "selection_status": "initial_configuration",
+  "evaluation_period": "validation"
+}

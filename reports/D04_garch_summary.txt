@@ -1,0 +1,20 @@
+                       Zero Mean - GARCH Model Results                        
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.000
+Mean Model:                 Zero Mean   Adj. R-squared:                  0.000
+Vol Model:                      GARCH   Log-Likelihood:               -2577.29
+Distribution:                  Normal   AIC:                           5160.59
+Method:            Maximum Likelihood   BIC:                           5176.00
+                                        No. Observations:                 1258
+Date:                Wed, Nov 25 2026   Df Residuals:                     1258
+Time:                        16:25:01   Df Model:                            0
+                             Volatility Model                             
+==========================================================================
+                 coef    std err          t      P>|t|    95.0% Conf. Int.
+--------------------------------------------------------------------------
+omega          0.0640  2.954e-02      2.166  3.034e-02 [6.076e-03,  0.122]
+alpha[1]       0.1185  3.407e-02      3.476  5.081e-04 [5.167e-02,  0.185]
+beta[1]        0.8751  2.823e-02     31.005 4.615e-211   [  0.820,  0.930]
+==========================================================================
+
+Covariance estimator: robust

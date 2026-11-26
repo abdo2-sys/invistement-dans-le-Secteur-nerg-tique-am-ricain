@@ -1,0 +1,4 @@
+period,observations,features,start_date,end_date
+train,1238,10,2018-02-01,2022-12-30
+validation,502,10,2023-01-03,2024-12-31
+test,459,10,2025-01-02,2026-10-30

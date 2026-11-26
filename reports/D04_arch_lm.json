@@ -1,0 +1,8 @@
+{
+  "lags": 10,
+  "lm_statistic": 309.7697174634567,
+  "lm_pvalue": 1.3349750801327802e-60,
+  "f_statistic": 40.84126761143751,
+  "f_pvalue": 5.554637461156503e-70,
+  "arch_effect": true
+}

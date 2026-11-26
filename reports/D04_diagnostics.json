@@ -1,0 +1,28 @@
+{
+  "train": {
+    "observations": 1258,
+    "lags": 10,
+    "standardized_mean": 0.0039009798926161947,
+    "standardized_variance": 0.9986562546654361,
+    "arch_lm_statistic": 15.624277308845908,
+    "arch_lm_pvalue": 0.11090492953658011,
+    "remaining_arch_effect": false,
+    "ljung_box_pvalue": 0.6538444566092944,
+    "ljung_box_squared_pvalue": 0.10042925622863039,
+    "jarque_bera_statistic": 346.5651541040279,
+    "jarque_bera_pvalue": 5.550511110685392e-76
+  },
+  "train_validation": {
+    "observations": 1760,
+    "lags": 10,
+    "standardized_mean": 0.004197064355590612,
+    "standardized_variance": 0.9991995142782271,
+    "arch_lm_statistic": 16.978531340562014,
+    "arch_lm_pvalue": 0.07484037837400907,
+    "remaining_arch_effect": false,
+    "ljung_box_pvalue": 0.6475798577095199,
+    "ljung_box_squared_pvalue": 0.06329475107493014,
+    "jarque_bera_statistic": 416.6886660741735,
+    "jarque_bera_pvalue": 3.290075212214317e-91
+  }
+}
